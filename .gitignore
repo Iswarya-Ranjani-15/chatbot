@@ -1,0 +1,9 @@
+.env
+firebase-service-account.json
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/

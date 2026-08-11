@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: universal-chatbot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: FLASK_SECRET_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-1.5-flash
+      - key: ACTIVE_CONFIG
+        value: universal_config.json
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
